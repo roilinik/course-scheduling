@@ -1,6 +1,6 @@
 # course-scheduling
 
-**Team members:** Roi Linik, [TEAM MEMBER 2], [TEAM MEMBER 3 (if any)]
+**Team members:** רועי ליניק, עילאי מורדן
 
 Algorithms – Assignment 1: scheduling courses in classrooms (C++).
 
